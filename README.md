@@ -3,8 +3,11 @@
 Identitas Mahasiswa
 
 Nama: Muhammad Daffa Saputra
-NPM: 2025606601027
+
+NIM: 2025606601027
+
 Kelas: STI-A
+
 Mata Kuliah: Praktikum Pemrograman Berorientasi Objek
 
 Sistem manajemen gym berbasis Laravel 12 + MySQL, dikembangkan untuk tugas besar

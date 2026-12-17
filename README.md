@@ -8,7 +8,7 @@ NIM: 2025606601027
 
 Kelas: STI-A
 
-Mata Kuliah: Praktikum Pemrograman Berorientasi Objek
+Mata Kuliah: Praktikum Pemrograman Berorientasi Objek (PBO)
 
 Sistem manajemen gym berbasis Laravel 12 + MySQL, dikembangkan untuk tugas besar
 Praktikum Pemrograman Berorientasi Objek (PBO).
